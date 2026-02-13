@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.contacttopnav {
+    background-color: rgb(23, 23, 23);
+    padding: 10px;
+}
+
+.contacttopnav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 10px;
+}
+
+.contacttopnav a:hover {
+    color: rgb(151, 151, 151);
+}
+
+
+img{
+    width: 300px;
+    height: 300px;
+    border-radius: 0%;
+}
