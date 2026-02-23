@@ -1,46 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CUABO WEBPAGE</title>
+    <title>CUABO | Portfolio</title>
 
-<!--NAVIGATION BART-->
-    <div class="topnav">
-    <a class="active" href="#home">Home</a>
-    <a href="news.html">News</a>
-    <a href="contact.html">Contact</a>
-    <a href="about.html">About</a>
-
-
-        <!--LINKING CSS FILE-->
+    <!-- Link to CSS file -->
     <link rel="stylesheet" href="style.css">
-    </div>
 </head>
 
 <body>
 
-    <h1>Welcome to CUABO WEBPAGE</h1>
-    <p>This is a simple webpage created for the CUABO project.</p>
+    <!--NAVIGATION BAR (TOP OF Z DESIGN)-->
+    <div class="topnav">
+        <!-- Navigation links -->
+        <a class="active" href="home.html">Home</a>
+        <a href="contact.html">Contact</a>
+       
+    </div>
 
-    <!--THIS SECTION IS SIMPLE BUTTON THST CAN BE CLICKED-->
-    <section class="content-section">
-            <div class="feature-box">
-                <h3> I Learn Something New</h3>
-                <p>Click the button below to get started!</p>
-                <button class="btn" onclick="showMessage()">Click Me!</button>
-                <p id="message" class="message"></p>
-            </div>
-        </section>
+    <!--HEADER SECTION-->
+    <header class="header-section">
+        <h1>Welcome to My Portfolio</h1>
+        
+    </header>
+
+    <!-- ABOUT SECTION-->
+    <section class= "image-section">
+        <div class="feature-box">
+        <div class="container">
+
+        <img src="sheryn.jpg" alt="Sheryn Cuabo" class="profile-image">
+            
+        <div class="text">
+
+        <h1>About Me</h1>
+            <p>Hello, I am Sheryn Cuabo. An aspiring Network Technician.</p>
+            <p>I am currently studying Information Technology.</p> 
+            <p>I am focusing on networking and infrastructure technologies.</p>
+        </div>
+
+        </div>
+        </div>        
+    </section>
 
 
-    <!--JS -->
 
+    <!--LEARNING SECTION-->
+    <section class="learning-section">
+        <div class="learn-box">
+            <h2>I am currently learning about: </h2>
+            <ol>
+                <li>Network Protocols</li>
+                <li>Network Security</li>
+                <li>Cloud Computing</li>
+                <li>Virtualization</li>
+            </ol>
+        
+        </div>
+
+
+
+
+    </section>
+
+    <!-- FOOTER-->
+    <footer>
+        <p>© 2026 Sheryn Cuabo | Portfolio</p>
+    </footer>
+
+    <!-- Link JavaScript -->
     <script src="script.js"></script>
 
-
-
-
-    
 </body>
 </html>

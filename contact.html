@@ -1,46 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CONTACT PAGE</title>
+    <title>Contact Us</title>
 
-    <div class="contacttopnav">
-    <a href="home.html">Home</a>
-    <a href="news.html">News</a>    
-    <a href="contact.html">Contact</a>
-    <a href="about.html">About</a>
-
+    <!-- Link to external CSS file -->
     <link rel="stylesheet" href="stylecontact.css">
+</head>
+
+<body>
+
+    <!--TOP NAVIGATION-->
+    <div class="contacttopnav">
+        <!-- Navigation links -->
+        <a href="home.html">Home</a>
+        <a href="contact.html">Contact</a>
+        
     </div>
 
-</head>
-<body> 
-       
-    <h1>Contact Page</h1>
-    <p>Please Contact my partner for more information</p>
-    <p>Email: <a href="mailto:sheryn.cuabo@example.com">sheryn@example.com</a></p>
+    <!--HEADER SECTION -->
+    <header class="header-section">
+        <h1>Contact Me!!</h1>
+        <p>We are pleased to assist you with your inquiries.</p>
+    </header>
 
-
-
-    <!--THIS SECTION IS SIMPLE BUTTON THST CAN BE CLICKED-->
+    <!-- MAIN CONTENT -->
     <section class="content-section">
-            <div class="feature-box">
-                <p>Click the button below to get started!</p>
-                <button class="btn" onclick="showMessage()">Click To Know Me</button>
-                <p id="message" class="message"></p>
-            </div>
-        </section>
+        <div class="feature-box">
 
+            <!-- Formal message -->
+            <h2>If you require further information, kindly contact me or our representative.</h2>
 
-    <!--JS -->
+            <!-- Email link -->
+            <p>Email: 
+                <a href="sheryn.cuabo@urios.edu.ph" class="email-link">
+                    sheryn.cuabo@urios.edu.ph
+                </a>
+            </p>
+            
+    
+        <p>Project Link:
+            <a href="https://cuabo-application-dev-xi.vercel.app/"class="project-link">
+                https://cuabo-application-dev-xi.vercel.app/
+            </a>
+        </p>
+            
 
+            <!-- Button instruction -->
+            <p>You may also click the button below for a welcome message.</p>
+
+            <!-- Button that calls JavaScript function -->
+            <button class="btn" onclick="showMessage()">Click To Know More</button>
+
+            <!-- Paragraph where message will appear -->
+            <p id="message" class="message"></p>
+
+        </div>
+    </section>
+
+    <!--IMAGE SECTION-->
+    <section class="image-section">
+        <!-- This will sisplay image -->
+        <img src="cat.jpg" alt="Assistant Image">
+    </section>
+
+    <!--FOOTER-->
+    <footer>
+        <p>© 2026 CUABO Website. All Rights Reserved.</p>
+    </footer>
+
+    <!-- This will link to JavaScript file -->
     <script src="scriptcontact.js"></script>
 
-
-
-    <!--Contact information-->
-
-    <img src="cat.jpg"> 
 </body>
 </html>

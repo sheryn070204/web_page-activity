@@ -1,24 +1,27 @@
+// Function that runs when button is clicked
 function showMessage() {
+
+    // Get the paragraph where message will appear
     const messageElement = document.getElementById('message');
+
+    // List of formal messages
     const messages = [
-        ' HELLO I AM A HUMAN HELPER',
-        ' MY NAME IS CATTIE AND I AM HERE TO HELP YOU',
-        ' WHAT CAN I HELP YOU WITH TODAY?',
-    
+        'Hello, and welcome to our website.',
+        'My name is Cattie, sheryns assistant.',
+        'Please let us know how we may assist you today by sending message on email above.'
     ];
-    
-    // random selection of messgae
+
+    // Select a random message from the list
     const randomMessage = messages[Math.floor(Math.random() * messages.length)];
-    
-    // Display
+
+    // Display the selected message
     messageElement.textContent = randomMessage;
-    messageElement.classList.add('show');
-    
-    // Hide the message after 3 seconds
+
+    // message will disappear after 5 seconds
     setTimeout(function() {
-        messageElement.classList.remove('show');
-    }, 3000);
+        messageElement.textContent = "";
+    }, 5000);
 }
 
-// Add console message for fun
-console.log('✨ Welcome to CUABO! JavaScript is loaded and ready!');
+// Console message to confirm JavaScript is working
+console.log('Welcome to CUABO Website. JavaScript successfully loaded.');
