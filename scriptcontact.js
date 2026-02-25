@@ -11,8 +11,9 @@ function showMessage() {
         'Please let us know how we may assist you today by sending message on email above.'
     ];
 
-    // Select a random message from the list
-    const randomMessage = messages[Math.floor(Math.random() * messages.length)];
+    // Select the next message in sequence
+    const randomMessage = messages[currentIndex];
+    currentIndex = (currentIndex + 1) % messages.length;
 
     // Display the selected message
     messageElement.textContent = randomMessage;
@@ -22,6 +23,9 @@ function showMessage() {
         messageElement.textContent = "";
     }, 5000);
 }
+
+// Variable to track the current message index
+let currentIndex = 0;
 
 // Console message to confirm JavaScript is working
 console.log('Welcome to CUABO Website. JavaScript successfully loaded.');
