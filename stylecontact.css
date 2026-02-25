@@ -38,17 +38,27 @@ body {
 
 /*CONTENT SECTION*/
 .content-section {
-    margin: 40px; 
+    margin: 20px; 
+}
+
+/* INFO CONTAINER */
+.info-container {
+    display: block;
+}
+
+.info-container .content-section {
+    width: 100%;
 }
 
 /* Box that contains content */
 .feature-box {
-    background-color: #f4f4f4; 
-    padding: 30px;
-    border-radius: 10px; 
-    display: inline-block; 
-    border: 5px solid #dddddd;
-    margin: 10px;
+    background-color: transparent; 
+    padding: 20px;
+    border-radius: 0; 
+    display: block; 
+    border: none;
+    margin: 0;
+    text-align: center;
     
 }
 

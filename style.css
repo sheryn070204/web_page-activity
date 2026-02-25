@@ -57,9 +57,9 @@ body {
 .container img {
     width: 250px; 
     height: 250px; 
-    border-radius: 40%; 
+    border-radius: 50%; 
     margin-left: 70px;
-    border: #dddddd solid 5px;
+    border: none;
    
 }
 
@@ -87,22 +87,24 @@ h1 {
 }
 
 .feature-box {
-    background-color: #f4f4f4; 
-    padding: 30px;
-    border-radius: 40px; 
-    display: inline-block; 
-    border: 5px solid #dddddd;
+    background-color: transparent; 
+    padding: 20px;
+    border-radius: 20px; 
+    display: block; 
+    border: 3px solid #dddddd;
+    text-align: center;
     
 }
 
 .learn-box {
-    background-color: #f4f4f4; 
-    padding: 30px;
-    border-radius: 40px; 
-    display: inline-block; 
-    border: 5px solid #dddddd;
+    background-color: transparent; 
+    padding: 20px;
+    border-radius: 0; 
+    display: block; 
+    border: none;
     margin-top: 8px;
     margin-bottom: 40px;
+    text-align: center;
    
     
 }
@@ -115,5 +117,5 @@ ol {
 
 li {
   margin-bottom: 8px; 
-  text-align: left;
+  text-align: center;
 }
